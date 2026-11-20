@@ -1891,6 +1891,9 @@ function createNormal(prop, generator) {
 
   function cw_startSimulation() {
     cw_paused = false;
+    if (!doDraw) {
+      return;
+    }
     cw_animationFrameId = window.requestAnimationFrame(gameLoop);
   }
 
